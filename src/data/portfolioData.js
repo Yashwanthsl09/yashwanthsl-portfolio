@@ -37,6 +37,17 @@ export const projects = [
     link:"https://github.com/Yashwanthsl09/ColdChainHub"
   },
   {
+  id: "dice-game",
+  number: "03",
+  title: "Dice Guess Game",
+  category: "React / Interactive Game",
+  description: "An interactive dice guessing game where players predict a dice roll from 1 to 6, with animated rolls, sound effects and session-based history.",
+  details: "Built with React, Vite, Tailwind CSS, React Router, Material UI and Axios. Implemented animated dice rolling with classic dice pips, synthesized rolling sound effects, guess validation, win detection, session-based roll history and reset controls using reusable components.",
+  stack: ["React", "Vite", "Tailwind CSS", "React Router", "Material UI", "Axios", "JavaScript"],
+  status: "Personal project",
+  link: "dice-game-five-psi.vercel.app"
+},
+  {
     id: "jobtracker", number: "03", title: "AI-Powered Smart Job Application & Interview Tracker", category: "Full Stack / Workflow",
     description: "A full-stack application designed to manage job applications, interviews and preparation activities in one workflow.",
     details: "Built using Spring Boot, React.js, PostgreSQL, Spring Security, JWT and Hibernate/JPA. Implemented REST APIs, authentication, interview scheduling, preparation tracking, feedback and application status management.",
